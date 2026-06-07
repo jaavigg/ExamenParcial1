@@ -1,0 +1,22 @@
+<div class="contenedor">
+
+  <h1>Cronómetro</h1>
+
+  <div class="tiempo">
+    {{ formatearTiempo(contador) }}
+  </div>
+
+  <div class="botones">
+    <button mat-raised-button color="primary" (click)="play()">PLAY</button>
+    <button mat-raised-button color="warn" (click)="pausa()">PAUSA</button>
+    <button mat-raised-button color="accent" (click)="record()">RECORD</button>
+  </div>
+
+  <div class="lapsos">
+    <app-lapso
+      *ngFor="let l of lapsos"
+      [segundos]="l">
+    </app-lapso>
+  </div>
+
+</div>
